@@ -1,2 +1,3 @@
 # studying
-repository containing exercises from books that i read
+Repository containing exercises from books that I read.
+
