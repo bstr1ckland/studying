@@ -1,3 +1,5 @@
+// Chapter One - Basics
+
 #include <stdio.h>
 
 #define LOWER 0
@@ -24,4 +26,16 @@ int main() {
      * %.2f   -> prints as a floating point, 2 characters after decimal point
      * %6.2f  -> prints as a floating point, at least 6 characters wide and 2 after decimal point
      */
+    
+    // I/O
+    int c;
+    c = getchar();
+    
+    while ((c = getchar()) != EOF) {
+        putchar(c);
+    }
+    
+    printf("EOF: %d\n", EOF);
+    
+    return 0;
 }
